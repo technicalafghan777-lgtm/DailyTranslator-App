@@ -1,0 +1,6 @@
+{
+  "name": "Daily Translator",
+  "description": "AI voice and text translator with live conversation mode, 100+ languages, male and female TTS, offline support, history, and dark/light themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
